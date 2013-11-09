@@ -33,7 +33,7 @@ Values (_val_) for each of these types is as follows:
 ##### s, ls, ee, e
 
 - Any part of an ISO-8061 date ([-]Y{1,7}-MM-DD). That is, a positive or negative integer for year up to 7 digits, followed by one or both of two-digit month and day, with dash separators.
-- Reference to tSpan[0] of another Period in the PeriodCollection, or part of one, and an operator indicating _before_ (**<**), _after_ (**>**), or _equal_ (**=**); e.g. **_>37.e_** indicated "after the end of Period 37."
+- Reference to tSpan[0] of another Period in the PeriodCollection, or part of one, and an operator indicating _before_ (**<**), _after_ (**>**), _about_ (**_~_**), or _equal_ (**=**); e.g. **_>37.e_** indicated "after the end of Period 37."
 
 ##### duration, cduration, cstep
 
