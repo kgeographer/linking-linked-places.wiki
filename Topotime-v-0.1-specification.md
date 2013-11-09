@@ -28,6 +28,19 @@ A tSpan always has a Start (**_s_**), and may have Latest Start (**_ls_**), Earl
 
 > Multi-part [ { “s”: “_val_”, [“ls”: “_val_”, “ee”: “_val_", ] “e”: “_val_” },  { “s”: “_val_”, [“ls”: “_val_”, “ee”: “_val_", ] “e”: “_val_” } ]
 
+Values (_val_) for each of these types is as follows:
+
+######s, ls, ee, e
+
+- Any part of an ISO-8061 date ([-]Y{1,7}-MM-DD). That is, a positive or negative integer for year up to 7 digits, followed by one or both of two-digit month and day.
+- Reference to tSpan[0] of another Period in the PeriodCollection, or part of one, and an operator indicating _before_ (**<**), _after_ (**>**), or _equal_ (**=**); e.g. **_>37.e_** indicated "after the end of Period 37."
+
+######duration, cduration, cstep
+
+- An integer and _d_, _m_, or _y_ indicating days, months, or years respectively; e.g. 18m is 18 months (usually 18 * 30 days).
+
+
+
 
 
 #### Event
