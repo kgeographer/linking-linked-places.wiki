@@ -2,11 +2,21 @@ Topotime data is principally represented in JSON (soon to be JSON-LD). Each Topo
 ### Definition of terms
 #### Period
 
+A **_Period_** is any temporal thing.  Periods can be typed with an optional _class_ designation; those recognized so far are _Event_, _HistoricalPeriod_, and _Lifespan_, which have distinctive qualities we may want to visualize or reason about differently.
+
 #### PeriodCollection
+
+A collection of Periods is a **_PeriodCollection_** (clever, eh?). Each Topotime data file consists of one PeriodCollection, which in turn contains one required **_periods_** array, and optional **_relations_**, **_actors_**, or **_places_** arrays.
 
 #### Projection
 
+Each PeriodCollection has a defined **_projection_**, with **_atom_**, **_origin_**, **_dateType_**, and **_scale_** attributes.
+
 #### tSpan
+
+Every Period has one or more **_tSpan_** describing its temporal extents. A tSpan is analogous to a geometrical expression describing spatial extents, common formats for which include GeoJSON, TopoJSON, WKT, KML, and Shapefiles.
+
+A tSpan always has a Start (**_s_**), and may have Latest Start (**_ls_**), Earliest End (**_ee_**), and End (**_e_**). A Period is assumed to have occurred **throughout** the defined tSpan. If it happened **some time during** the tSpan, it is flagged with **during: True**.
 
 #### Event
 
