@@ -41,4 +41,8 @@ Values (_val_) for each of these types is as follows:
 
 #### Event
 
+An **_Event_** is a kind (sub-class) of Period. Events can be composite; that is, have sub-event parts. These relations are indicated in the **_relations_** array (see below). Part-of relations are distinguished from incidental temporal containment; they are authored assertions. An event can occur within the same period of time as another without being part of it in any sense. The set membership of composite events is a subjective matter, as are the definitions of events themselves.
+
 #### HistPeriod
+
+A **_HistPeriod_** is a kind of Period (a sub-class) . HistPeriods are meant to cover the case of named Historical periods, like "Early Dynastic Egypt," or the "Old Nubian Period", and can be composite; that is, have sub-HistPeriod parts. These relations are indicated in the **_relations_** array (see below). 
