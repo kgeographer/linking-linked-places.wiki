@@ -18,15 +18,16 @@ Every Period has one or more **_tSpan_** describing its temporal extents. A tSpa
 
 A tSpan always has a Start (**_s_**), and may have Latest Start (**_ls_**), Earliest End (**_ee_**), and End (**_e_**). A Period is assumed to have occurred **throughout** the defined tSpan. If it happened **some time during** the tSpan, it is flagged with **during: True**.
 
-> Standard: { “s”: “<val>”, [“ls”: “<val>”, “ee”: “<val>, ] “e”: “<val>” }
+> Standard { “s”: “_val_”, [“ls”: “_val_”, “ee”: “<val>, ] “e”: “_val_” }
 
-> Duration { “s”: “<val>”, “duration”: “<val>” [, “minduration”: “<val>”] }
+> Duration { “s”: “_val_”, “duration”: “_val_” [, “minduration”: “_val_”] }
 
-> During	 { “s”: “<val>”, “e”: “<val>, “duration”: “<val>”, “during”: True }
+> During { “s”: “_val_”, “e”: “<val>, “duration”: “_val_”, “during”: True }
 
-> Cyclical { “s”: “<val>”, [“ls”: “<val>”, “ee”: “<val>, ] “e”: “<val>”,  "cduration": "<val>", "cstep": "<val>"}
+> Cyclical { “s”: “_val_”, [“ls”: “_val_”, “ee”: “<val>, ] “e”: “_val_”, "cduration": “_val_”, "cstep": “_val_”}
 
-> Multi-part [ { “s”: “<val>”, [“ls”: “<val>”, “ee”: “<val>, ] “e”: “<val>” }, { “s”: “<val>”, [“ls”: “<val>”, “ee”: “<val>, ] “e”: “<val>” } ]
+> Multi-part [ { “s”: “_val_”, [“ls”: “_val_”, “ee”: “<val>, ] “e”: “_val_” },  { “s”: “_val_”, [“ls”: “_val_”, “ee”: “<val>, ] “e”: “_val_” } ]
+
 
 
 #### Event
