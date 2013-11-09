@@ -18,6 +18,15 @@ Every Period has one or more **_tSpan_** describing its temporal extents. A tSpa
 
 A tSpan always has a Start (**_s_**), and may have Latest Start (**_ls_**), Earliest End (**_ee_**), and End (**_e_**). A Period is assumed to have occurred **throughout** the defined tSpan. If it happened **some time during** the tSpan, it is flagged with **during: True**.
 
+Standard 	{ “s”: “<val>”, [“ls”: “<val>”, “ee”: “<val>, ] “e”: “<val>” }
+Duration	{ “s”: “<val>”, “duration”: “<val>” [, “minduration”: “<val>”] }
+During		{ “s”: “<val>”, “e”: “<val>, “duration”: “<val>”, “during”: True }
+Cyclical	{ “s”: “<val>”, [“ls”: “<val>”, “ee”: “<val>, ] “e”: “<val>”, 
+		  "cduration": "<val>", "cstep": "<val>"}
+Multi-part	[ { “s”: “<val>”, [“ls”: “<val>”, “ee”: “<val>, ] “e”: “<val>” }, 
+ 		  { “s”: “<val>”, [“ls”: “<val>”, “ee”: “<val>, ] “e”: “<val>” } ]
+
+
 #### Event
 
 #### HistPeriod
