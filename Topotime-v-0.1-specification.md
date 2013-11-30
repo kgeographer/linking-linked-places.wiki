@@ -46,7 +46,7 @@ These can take two forms:
 - An array of three values between 0 and 1, assumed to be Y values at 0.25, 0.5, qnd 0.75 of the distance between either **s** and **ls** or **ee** and **e**.
 
 - An array of objects describing any number of interim points, in the form 
-[[[0.10, 0.3], [0.33, 0.45], [0.55, 0.68], [0.78, 0.93]]]
+: \[[[0.10, 0.3], [0.33, 0.45], [0.55, 0.68], [0.78, 0.93]]\]
 
 ##### duration, cduration, cstep
 
