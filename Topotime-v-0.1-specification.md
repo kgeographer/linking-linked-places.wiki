@@ -61,9 +61,9 @@ An **_Event_** is a kind (sub-class) of Period. Events can be composite; that is
 
 A **_HistPeriod_** is a kind of Period (a sub-class) . HistPeriods are meant to cover the case of named Historical periods, like "Early Dynastic Egypt," or the "Old Nubian Period", and can be composite; that is, have sub-HistPeriod parts. These relations are indicated in the **_relations_** array (see below). 
 
-#### Relation
+#### relations []
 
-#### Place
+#### places []
 
-#### Actor
+#### actors []
 
