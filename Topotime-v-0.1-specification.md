@@ -1,6 +1,6 @@
 Topotime data is principally represented in JSON (soon to be JSON-LD). Each Topotime data file holds one  _PeriodCollection_, which contains at least a **periods** array of one or more **_Period_**. Optional arrays include **relations** (one or more **_Relation_** between two Periods or between a Period and a Place or Actor), and respective **places** or **actors** arrays as required. Topotime data files (.ttj) can be rendered to interactive timelines in web pages by the Topotime D3 layout and analyzed by Python programs for computing closeness, temporal intersections and unions, and density.
 
-Examples appear in /data/topotime_format.json and other files in that folder.
+Formatting examples appear in /data/topotime_format.json and other files in that folder.
 ### The elements of Topotime
 #### Period
 
