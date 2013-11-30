@@ -47,7 +47,7 @@ These can take two forms:
 
 - An array of objects describing any number of interim points as percentages, ascending from [0, 0] or descending from [1, 1], in the form 
 
-   {"sls":\[[[0.10, 0.3], [0.33, 0.45], [0.55, 0.68], [0.78, 0.93]]\]}
+    {"sls"\:\[[[0.10, 0.3], [0.33, 0.45], [0.55, 0.68], [0.78, 0.93]]\]}
 
 ##### duration, cduration, cstep
 
