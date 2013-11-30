@@ -47,7 +47,7 @@ These can take two forms:
 
 - An array of objects describing any number of interim points as percentages, ascending from [0, 0] or descending from [1, 1], in the form 
 
-> "tSpan" { "sls": [[[0.10, 0.3], [0.33, 0.45], [0.55, 0.68], [0.78, 0.93]]] }, "e": "1492-10-10']
+> "tSpan": { "sls": [\[[0.10, 0.3], [0.33, 0.45], [0.55, 0.68], [0.78, 0.93]\]] }, "e": "1492-10-10']
 
 ##### duration, cduration, cstep
 
