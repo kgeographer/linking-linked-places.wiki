@@ -32,14 +32,14 @@ A Period is assumed to have occurred **throughout** the defined tSpan. If it hap
 
 > Multi-part [ { “s”: “_val_”, [“ls”: “_val_”, “ee”: “_val_", ] “e”: “_val_” },  { “s”: “_val_”, [“ls”: “_val_”, “ee”: “_val_", ] “e”: “_val_” } ]
 
-#### Allowed values (_val_)
+##### Allowed values (_val_)
 
-##### s, ls, ee, e
+###### s, ls, ee, e
 
 - Any part of an ISO-8061 date ([-]Y{1,7}-MM-DD). That is, a positive or negative integer for year up to 7 digits, followed by one or both of two-digit month and day, with dash separators.
 - Reference to tSpan[0] of another Period in the PeriodCollection, or part of one, and an operator indicating _before_ (**<**), _after_ (**>**), _about_ (**_~_**), or _equal_ (**=**); e.g. **_>37.e_** indicates "after the end of Period 37."
 
-##### sls, eee
+###### sls, eee
 
 These can take two forms:
 
@@ -49,7 +49,7 @@ These can take two forms:
 
 > "tSpans": [{ "s": "1412", "sls": [(0.10, 0.3), (0.33, 0.45), (0.55, 0.68), (0.78, 0.93)], "ls": "1425", "e": "1492-10-10" }]
 
-##### duration, cduration, cstep
+###### duration, cduration, cstep
 
 - An integer and _d_, _m_, or _y_ indicating days, months, or years respectively; e.g. 18m is 18 months (usually 18 * 30 days).
 
@@ -60,3 +60,10 @@ An **_Event_** is a kind (sub-class) of Period. Events can be composite; that is
 #### HistPeriod
 
 A **_HistPeriod_** is a kind of Period (a sub-class) . HistPeriods are meant to cover the case of named Historical periods, like "Early Dynastic Egypt," or the "Old Nubian Period", and can be composite; that is, have sub-HistPeriod parts. These relations are indicated in the **_relations_** array (see below). 
+
+#### Relation
+
+#### Place
+
+#### Actor
+
