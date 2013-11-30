@@ -1,4 +1,6 @@
 Topotime data is principally represented in JSON (soon to be JSON-LD). Each Topotime data file holds one  _PeriodCollection_, which contains an array of one or more _Period_ and an optional array of one or more _Relation_ between two Periods. Topotime data files (.ttj) can be rendered to interactive timelines in web pages by the Topotime D3 layout and analyzed by Python programs for computing closeness, temporal intersections and unions, and density.
+
+Examples appear in /data/topotime_format.json and other files in that folder.
 ### The elements of Topotime
 #### Period
 
@@ -16,9 +18,11 @@ Each PeriodCollection has a defined **_projection_**, with **_atom_**, **_origin
 
 Every Period has one or more **_tSpan_** describing its temporal extents. A tSpan is analogous to a geometrical expression describing spatial extents, common formats for which include GeoJSON, TopoJSON, WKT, KML, and Shapefiles.
 
-A tSpan always has a Start (**_s_**), and may have Latest Start (**_ls_**), Earliest End (**_ee_**), and End (**_e_**). A Period is assumed to have occurred **throughout** the defined tSpan. If it happened **some time during** the tSpan, it is flagged with **during: True**.
+A tSpan always has a Start (**_s_**), and may have Latest Start (**_ls_**), Earliest End (**_ee_**), and End (**_e_**). Additionally, Start/Latest Start (**_sls_**) and Earliest End/End (**_eee_**) can be specified to define curves at the beginning or end of tSpans, with arrays as described in the **Allowed Values** section below.
 
-> Standard { “s”: “_val_”, [“ls”: “_val_”, “ee”: “_val_", ] “e”: “_val_” }
+A Period is assumed to have occurred **throughout** the defined tSpan. If it happened **some time during** the tSpan, it is flagged with **during: True**.
+
+> Standard { “s”: “_val_”, [“ls”: “_val_”, “ee”: “_val_", “sls”: “_val_”, “eee”: “_val_",] “e”: “_val_” }
 
 > Duration { “s”: “_val_”, “duration”: “_val_” [, “minduration”: “_val_”] }
 
@@ -28,12 +32,22 @@ A tSpan always has a Start (**_s_**), and may have Latest Start (**_ls_**), Earl
 
 > Multi-part [ { “s”: “_val_”, [“ls”: “_val_”, “ee”: “_val_", ] “e”: “_val_” },  { “s”: “_val_”, [“ls”: “_val_”, “ee”: “_val_", ] “e”: “_val_” } ]
 
-Values (_val_) for each of these types is as follows:
+#### Allowed values (_val_)
 
 ##### s, ls, ee, e
 
 - Any part of an ISO-8061 date ([-]Y{1,7}-MM-DD). That is, a positive or negative integer for year up to 7 digits, followed by one or both of two-digit month and day, with dash separators.
 - Reference to tSpan[0] of another Period in the PeriodCollection, or part of one, and an operator indicating _before_ (**<**), _after_ (**>**), _about_ (**_~_**), or _equal_ (**=**); e.g. **_>37.e_** indicates "after the end of Period 37."
+
+##### sls, eee
+
+These can take two forms:
+
+- An array of three values between 0 and 1, assumed to be Y values at 0.25, 0.5, qnd 0.75 of the distance between either **s** and **ls** or **ee** and **e**.
+
+- An array of objects describing any number of interim points, in the form 
+
+: [[0.10, 0.3], [0.33, 0.45], [0.55, 0.68], [0.78, 0.93]]
 
 ##### duration, cduration, cstep
 
