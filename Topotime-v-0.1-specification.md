@@ -63,7 +63,12 @@ A **_HistPeriod_** is a kind of Period (a sub-class) . HistPeriods are meant to 
 
 #### relations []
 
+A **_relation_** is an explicit connection between two periods not of a temporal characteristic (like the references used in periods) but of a logical, causal or heuristic kind. There are currently two relations that are computed on in the D3 layout:
+
+- part_of indicates that one period exists within another, and the results of computing part_of are currently only used to graphically place one period inside another, but could be tied to statistical reasoning of unknown dates or for developing other aggregated statistics. As seen in the general D3 example, part_of can be nested to as many levels as desired, but needs to be accounted for specifically in the graphical display.
+
+- participates_in indicates that one period (the target) is meaningfully shared by other periods (the source or sources). This is currently only used to graphically represent a shared period as being stretched out to overlap the periods that "participate" in it.
+
 #### places []
 
 #### actors []
-
