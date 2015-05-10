@@ -1,4 +1,4 @@
-[Introduction](https://github.com/kgeographer/topotime/wiki)
+[Home](https://github.com/kgeographer/topotime/wiki)
 
 [v0.2](https://github.com/kgeographer/topotime/wiki/v0.2-Intro)
 * [specification](v0.2-Specification)
