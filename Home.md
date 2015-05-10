@@ -1,3 +1,4 @@
+Topotime is a data model, pragmatic JSON data format, D3 timeline layout, and functions for representing and computing over complex spatial-temporal phenomena, particularly for historical applications. Whereas Topotime v0.1 was focused on time, Topotime v0.2 models the spatial and temporal attributes of geographic features co-equally, and adopts the basic form of GeoJSON-LD.
 
 ##Compatibility
 The interpretation of data in Topotime format in order to render maps and timelines, and to compute over temporal expressions, will require software written specifically for that purpose. Topotime v0.1 has some D3 Javascript code and Python functions to work with the earlier format. Updating those to fit the new model is the work before us. It seems likely a 'lite' form of Topotime that can be read by any GeoJSON parser (ignoring time expressions) will be desirable middle ground.
