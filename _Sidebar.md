@@ -6,5 +6,5 @@
 
 [v0.1](https://github.com/kgeographer/topotime/wiki/v0.1-Intro)
 
-* [specification](https://github.com/kgeographer/topotime/wiki/Topotime-v-0.1-specification)
-* [ontology patterns](https://github.com/kgeographer/topotime/wiki/Topotime-v-0.1-ontology-patterns)
+* [specification](https://github.com/kgeographer/topotime/wiki/Topotime-v0.1-specification)
+* [ontology patterns](https://github.com/kgeographer/topotime/wiki/Topotime-v0.1-ontology-patterns)
