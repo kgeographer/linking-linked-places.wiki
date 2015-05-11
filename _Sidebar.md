@@ -1,4 +1,6 @@
-[v0.2 Introduction](https://github.com/kgeographer/topotime/wiki/v0.2-Introduction)
+[Home](https://github.com/kgeographer/topotime/wiki)
+
+v0.2 Introduction
 * [specification](v0.2-Specification)
 * [ontology patterns](v0.2-Ontology-Patterns)
 
