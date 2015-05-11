@@ -1,33 +1,37 @@
 Topotime is a data model, pragmatic JSON data format, D3 timeline layout, and functions for representing and computing over complex spatial-temporal phenomena, particularly for historical applications. Whereas Topotime v0.1 was focused on time, Topotime v0.2 models the spatial and temporal attributes of geographic features co-equally, and adopts the basic form of GeoJSON-LD.
 
-##Compatibility
-The interpretation of data in Topotime format in order to render maps and timelines, and to compute over temporal expressions, will require software written specifically for that purpose. Topotime v0.1 has some D3 Javascript code and Python functions to work with the earlier format. Updating those to fit the new model is the work before us. It seems likely a 'lite' form of Topotime that can be read by any GeoJSON parser (ignoring time expressions) will be desirable middle ground.
+##GeoJSON Compatibility
+GeoJSON (and close cousin TopoJSON) are arguably the most commonly used formats for web mapping applications. It is therefore desirable that a new data model and format joining spatial and temporal attributes for geographic features do so by extending GeoJSON. A goal of this project is that any existing GeoJSON-compatible software be able to interpret a Topotime data file as GeoJSON, with extended elements simply ignored.
+
+Topotime-compatible software would offer a range of functionality for rendering web maps and timelines, and computing over temporal expressions. Topotime v0.1 has some D3 JavaScript and Python code that works with the earlier format. Updating those to fit the new model is the work before us.
 
 ##Basics
-Like GeoJSON and GeoJSON-LD, Topotime represents collections of geographic features in a FeatureCollection. It differs from those formats in a few important respects:
+This project tries to accommodate the fact that many geographic features are "event-like" (e.g. crimes, tweets, journeys, trajectories) or otherwise inherently temporal (e.g. political boundaries, flows of anything over an interval). In fact **__all__** geographic features have temporal attributes, whether or not we have that data or use them for a particular application. Likewise, many temporal things are inherently spatial (e.g. historical periods like _Bronze Age Britain_; see [the PeriodO project](http//perio.do), [Pleiades Period Vocabulary](http://pleiades.stoa.org/vocabularies/time-periods)). All events occur somewhere, with a spatial footprint we might like to map.
 
-* Features can be either essentially spatial things (Place) or temporal things (Period). We are trying to accommodate the fact that many geographic features are "event-like" (e.g. crimes, tweets, journeys/trajectories) or otherwise inherently temporal (country boundaries, flows of anything over an interval, etc.). In fact **__all__** geographic features have temporal attributes, whether have the data or use them for a particular application or not. Likewise, many temporal things are inherently spatial (historical periods, e.g. Bronze Age Britain); all events occur somewhere. 
-* All Features have a set of one or more spatial-temporal Contexts, each consisting of a Geometry, a Timespan, or both.
-* Any number of Properties can be associated with a Feature (like GeoJSON) as well as with a Context.
+Like GeoJSON and GeoJSON-LD, Topotime represents collections of geographic features in a **FeatureCollection**. It differs from those formats in a few important respects:
 
-The **Geometry** object in a Topotime **Context** takes the same form as GeoJSON, having a type such as Point, Polyline, or Multipolygon, and a set of sets of coordinate pairs, of any complexity and resolution.
+* A **Feature** can be either an essentially spatial thing (a place) or temporal thing (a period or event of any complexity).  
+* All **Feature**s have a default **geometry**, zero or more default **properties**, and optional default **when** object.
+* All **Feature**s _can have_ a set of one or more spatial-temporal **settings**, each consisting of a **geometry**, and optional **when** and **properties** objects of any length. These serve to articulate changes to the feature over time.
 
-The **When** object in a Topotime **Context** is a set of **Timespan**s, each of which can be singular, multipart, cyclical, or duration-defined. **Timespan**s can be defined in terms of:
+The **geometry** object in a Topotime **Feature** or  **setting** takes the same form as GeoJSON, having a type such as Point, Polyline, or Multipolygon, and a set of sets of coordinate pairs, of any complexity and resolution.
 
-* a _start_ (**s**) and a _duration_ (**d**), or 
-* a _start_ (**s**), _end_ (**e**), and optional _latest start_ (**ls**) and _earliest end_ (**ee**) expressions
-* further articulation start and end ranges by means of any number of intermediary **sls** and **eee** expressions, respectively.
+The **when** object in a Topotime **setting** is a set of timespans, each of which can be singular, multipart, cyclical, or duration-defined. Timespans can be defined in terms of:
 
-Values for the _start_, _latest-start_, earliest-end, and _end_ expressions can be:
+* a _start_ (**s**), optional _end_ (**e**) and a _duration_ (**d**), or 
+* a _start_ (**s**), _end_ (**e**), and optional _latest-start_ (**ls**) and _earliest-end_ (**ee**) expressions
+* further articulation of start and end ranges with any number of intermediary **sls** and **eee** expressions, respectively.
 
-* ISO-8601 (YYYY-MM-DD, YYYY-MM or YYYY), or pointers to other **Feature**s in the **FeatureCollection**
-* prefixed by one of 4 operators, **_before_** (**<**), **_after_** (**>**), **_about_** (**~**), and **_equals_** (**=**)
+Values for the _start_, _latest-start_, _earliest-end_, and _end_ expressions can be:
+
+* in ISO-8601 format (YYYY-MM-DD, YYYY-MM or YYYY), or pointers to other **Feature**s in the **FeatureCollection**
+* prefixed by one of 4 operators, **_before_** (**<**), **_after_** (**>**), **_circa_** (**~**), and **_equals_** (**=**)
 
 For example:
 
-* **~1635-01** stands for 'around January, 1653 CE'
+* **~1635-01** stands for 'circa January, 1653'
 * **>23.s** stands for 'after the start of Feature 23 in this collection.'
 
 ##Relations
 
-Relations between features can be expressed as properties, referencing ontologies such as CIDOC-CRM, or any other  vocabulary. De-referencing and interpretation of such properties will rely on external libraries and software beyond the scope of this work.
+Relations between features can be expressed as properties, referencing ontologies such as CIDOC-CRM, or any other authority resource or vocabulary. De-referencing and interpretation of such properties will rely on external libraries and software beyond the scope of this work.
