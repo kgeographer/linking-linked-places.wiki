@@ -1,7 +1,8 @@
 [v0.2 Introduction](https://github.com/kgeographer/topotime/wiki)
 
-* [specification](v0.2-Specification)
-* [ontology patterns](v0.2-Ontology-Patterns)
+* [syntax example](syntax-example)
+* _[specification](soon_ v0.2-Specification)_
+* _[ontology patterns](soon_ v0.2-Ontology-Patterns)_
 
 [v0.1 Introduction](https://github.com/kgeographer/topotime/wiki/v0.1-Introduction)
 
