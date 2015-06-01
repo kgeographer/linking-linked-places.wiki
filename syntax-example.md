@@ -1,4 +1,4 @@
-
+`
 {
 "@context": {
   "FeatureCollection": "http://example.com/vocab#FeatureCollection",
@@ -52,6 +52,4 @@
     ]
   }]
 }
-`
-
 `
