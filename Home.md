@@ -42,7 +42,7 @@ For example:
 
 
 ##Movement Features
-One important category of "event-like features" involve geographic movement, for which we are modeling three sub-types: **journeys**, **historical routes**, and **flows**. An important related feature type are **ways**, the physical media upon which movement occurs (e.g. roads, rivers, canals, railways, and trails).
+One important category of "event-like features" involve geographic movement, for which we are modeling three sub-types: **journeys**,  **flows**, and **historical routes**. An important related feature type are **ways**, the physical media upon which movement occurs (e.g. roads, rivers, canals, railways, and trails).
 
 The following preliminary scope notes are intended to inform model and schema development.
 
@@ -54,20 +54,22 @@ The pilgrimage of the Buddhist monk Xuanzang, departing from Xi'an, China in 629
 
 A commercial voyage of unknown duration by one galea, captained by F. Morosi and sponsored by A. Morosini, between Venice and Cyprus, with one stop in Caput Malei, beginning 15 May 1323.
 
+
+###Flows
+
+A *flow* is a record of the magnitude of aggregated movement of something between two places during some period.
+
+_**examples:**_  
+Trade of commodities; migrations of people or animals; diffusion of information or cultural practices.
+
 ###Historical routes
-A *historical route* describes a path or set of paths -- often named -- between one or more sources and one or more destinations, traveled by multiple unspecified individuals or groups over a period of time. Like journeys, historical route paths are comprised of one or more segments.
+A *historical route* describes a path or set of paths -- often named -- between one or more sources and one or more destinations, traveled by multiple unspecified individuals or groups over a period of time. Like journeys, historical route paths are comprised of one or more segments. A historical route may correspond with one or more _**ways**_ -- roads, rivers, canals, etc.
 
 _**examples:**_  
 The Silk Road, comprising numerous overland and maritime paths between Europe and Asia.
 
 The Amber Routes, comprising three overland paths between the North and Baltic Seas and the Mediterranean Sea, used extensively between the Bronze Age and Medieval periods.
 
-###Flows
-
-A *flow* is a record of aggregated movement of something between two places.
-
-_**examples:**_  
-Trade of commodities; migrations of people or animals; diffusion of information or cultural practices.
 
 ##Other Relations
 
