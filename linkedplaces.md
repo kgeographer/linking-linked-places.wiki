@@ -1,4 +1,3 @@
-#Linked Places
 ##Modeling Historical Routes (hRoutes) in GeoJSON-T
 One important category of "event-like geographic features" involve geographic movement (**hRoutes**), for which we are modeling three sub-types: **journeys**,  **flows**, and **named routes**.
 A separate but related geographic feature type, which we refer to as **ways**, are the physical media upon which movement occurs (e.g. roads, rivers, canals, railways, and footpaths).
