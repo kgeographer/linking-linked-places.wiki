@@ -1,7 +1,7 @@
 [Introduction](https://github.com/kgeographer/topotime/wiki)
 
 * [Linked Places: Representing Historical Routes](Linked Places)
-* [Syntax examples](syntax-example)
+* [Syntax examples](syntax-examples)
 * _[specification](soon_ v0.2-Specification)_
 * _[ontology patterns](soon_ v0.2-Ontology-Patterns)_
 
