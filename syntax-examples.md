@@ -37,7 +37,7 @@ Journey segments are geometries in GeometryCollection, with optionally sequenced
 ```
 **Place feature**
 
-Generic GeoJSON-T Feature, with "when" member in a FeatureCollection (simplified gazetteer record 
+Generic GeoJSON-T Feature, with "when" member in a FeatureCollection (simplified gazetteer record)
 
 ```
 { "type": "FeatureCollection",
@@ -60,12 +60,15 @@ Generic GeoJSON-T Feature, with "when" member in a FeatureCollection (simplified
         "type": "Point"
       },
       "when": {
-        "timespan": ["-100-01-01","","","249-12-31","Early and "],
+        "timespan": ["-100-01-01","","","249-12-31","Roman (Early, Middle"],
         "duration": "",
         "periods": [{
-          "name": "Early and Middle Roman Periods", 
+          "name": "Early Roman Period", 
           "period_uri": "http://n2t.net/ark:/99152/p0mn2ndp7wn" 
-          }, {...}
+          },{
+          "name": "Middle Roman Period",
+          "period_uri": "http://n2t.net/ark:/99152/p0m63njsqs7"
+          }
         ]
     },
     { ... }
