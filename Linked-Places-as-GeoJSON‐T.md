@@ -1,6 +1,7 @@
-###Journeys, Flows, and hRoutes (named historical routes and route systems)
+###Journeys, Flows, and hRoutes 
+GeoJSON-T can be used to represent each of these types of historical movement data as a FeatureCollection, the structure of which will necessarily vary according to type. All will have two or more **Place** features; some will also include **Segment** features corresponding to paths (edges) between places (nodes). Segments are at this stage represented as geometries within a GeometryCollection. Whether to make them individual Features unto themselves in the case of Flows and hRoutes is an open question. 
 
-GeoJSON-T can be used to represent each of these types of historical movement data as a FeatureCollection, the structure of which will necessarily vary according to type. All will have two or more **Place** features; some will also include **Segment** features corresponding to paths (edges) between places (nodes). All are compliant with the existing GeoJSON standard.
+All forms are compliant with the existing GeoJSON standard; they constitute an extension in that they introduce a number of custom elements that will be ignored by exisitng GeoJSON-compatible software.
 
 ####Journeys
 A _Journey_ is a particular event of one or more persons traversing the earth surface. The actual geographic path taken may be known, estimated, unknown, or ignored. If it is unknown or ignored, its FeatureCollection will be composed only of Place features. If the path or course traveled is known or estimated, the FeatureCollection will include a single feature for the path, having a geometry of type GeometryCollection.  
