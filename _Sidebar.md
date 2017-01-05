@@ -1,7 +1,8 @@
 [Home (Introduction)](https://github.com/kgeographer/topotime/wiki)
 
-* [Linked Places: Representing Historical Movement](Linked Places)
-* [GeoJSON-T](GeoJSON-T)
-* [Syntax examples](syntax-examples)
-* _[specification](soon_ v0.2-Specification)_
+* [GeoJSON-T](GeoJSON-T)  
+* [Linked Places: Representing Historical Movement](Linked Places)    
+  * [GeoJSON-T for Journeys, Flows, and named Routes (hRoutes)]  (linked-places-geojsont)  
+* [Syntax examples](syntax-examples)  
+* _[specification](soon_ v0.2-Specification)_  
 
