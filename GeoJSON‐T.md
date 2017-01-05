@@ -13,7 +13,7 @@ But unlike GeoJSON, a **Feature** in GeoJSON-T can be either an essentially spat
 * If a **Feature** had multiple positions or extents over time, its **geometry** will be of type **GeometryCollection** -- an array of one or more **geometry** objects. Each of these must have a **when** temporal element, along with the standard **type** and **coordinates** elements.
 * Each **geometry** in a **GeometryCollection** can have an unlimited number of **properties**, although these are outside the GeoJSON specification and, like **when** elements, will be ignored by existing GeoJSON-compatible software.
 
-###The "when"
+###The structure of "when"
 
 The **when** object in a GeoJSON-T **Feature** (or in a **geometry** within a Feature's **GeometryCollection**) is comprised of:
 
