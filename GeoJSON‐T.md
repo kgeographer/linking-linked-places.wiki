@@ -13,21 +13,17 @@ But unlike GeoJSON, a **Feature** in GeoJSON-T can be either an essentially spat
 * If a **Feature** had multiple positions or extents over time, its **geometry** will be of type **GeometryCollection** -- an array of one or more **geometry** objects. Each of these must have a **when** temporal element, along with the standard **type** and **coordinates** elements.
 * Each **geometry** in a **GeometryCollection** can have an unlimited number of **properties**, although these are outside the GeoJSON specification and, like **when** elements, will be ignored by existing GeoJSON-compatible software.
 
-###Types of time
+###The "when"
 
-The **when** object in a GeoJSON-T **Feature** (or in a **geometry** within a Feature's **GeometryCollection**) is a set of one or more **timespans**, each of which can be singular, multipart, cyclical, or duration-defined. A **timespan** can be defined in terms of:
+The **when** object in a GeoJSON-T **Feature** (or in a **geometry** within a Feature's **GeometryCollection**) is comprised of:
 
-* a _start_ (**s**), optional _end_ (**e**) and a _duration_ (**d**), or
-* a _start_ (**s**), _end_ (**e**), and optional _latest-start_ (**ls**) and _earliest-end_ (**ee**) expressions
+- a set of one or more **timespans**, specified by a 5-part array, the positions of which correspond to [start, latest-start, earliest-end, end, label]. Values for the first four can be any valid ISO-8601 expression, e.g. YYYY-MM-DD, YYYY-MM or YYYY; by convention, years preceded by a minus (-) are interpreted as BCE.
 
+- a **duration** property whose value can either be 
+	- null (indicating the phenomena occured or was valid _**throughout**_ the timespan(s); or
+	
+	- an integer followed by a single letter (d, m, y for day, month, years respectively)
 
-Values for the _start_, _latest-start_, _earliest-end_, and _end_ expressions can be:
+- an optional **follows** property, whose value can be an internal identifier for the preceding segment of an ordered set
 
-* in ISO-8601 format (YYYY-MM-DD, YYYY-MM or YYYY), or
-* pointers to other **Feature**s in the **FeatureCollection**
-* both of these can be prefixed by one of 4 operators, **_circa_** (**~**), **_before_** (**<**), **_after_** (**>**), and **_equals_** (**=**)
-
-For example:
-
-* **~1635-01** stands for 'circa January, 1653'
-* **>23.s** stands for 'after the start of Feature 23 in this collection.'
+An outstanding issue is whether to permit a **_circa_** operator for the four temporal expressions in timespans. For example: **~1635-01** could stand for 'circa January, 1653' -- with the question of how to represent that visually or in computation left to individual software applications.

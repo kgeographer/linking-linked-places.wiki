@@ -22,7 +22,8 @@ _example: one segment of a journey (two places and single line indicating connec
 		"geometry": {
 			"type": "Point"
 			"coordinates": [93.867,40.35]
-		}
+		},
+		"when": {...}
 	}, {
 		"type": "Feature"
 		"@featureType": "Place"
@@ -33,7 +34,8 @@ _example: one segment of a journey (two places and single line indicating connec
 		"geometry: {
 			"type": "Point"
 			"coordinates": [108.9423,34.26]
-		}
+		},
+		"when": {...}
 	}, {
 		"type": "Feature"
 		"featureType": "Path"
@@ -44,7 +46,7 @@ _example: one segment of a journey (two places and single line indicating connec
 		      "type": "LineString",
 		      "coordinates": [[93.867,40.35],[108.9423,34.26]]
 			      "when": {
-			        "timespan": ["0645-01-01","","","0645-12-31","in 645"],
+			        "timespans": [["0645-01-01","","","0645-12-31","in 645"]],
 			        "follows": "5001-79",
 			        "duration": "3d"
 			      },
@@ -84,7 +86,8 @@ _example: the flow of 12 ships between Abydos and Acre during a 170-year period_
       "geometry": {
         "coordinates": [26.405553,40.190912],
         "type": "Point"
-      }
+      },
+		"when": {...}
     }, {
       "type": "Feature",
       "featureType": "Place",
@@ -97,7 +100,8 @@ _example: the flow of 12 ships between Abydos and Acre during a 170-year period_
       "geometry": {
         "coordinates": [35.072046,32.918629],
         "type": "Point"
-      }
+      },
+		"when": {...}
     }, {
       "type": "Feature",
       "featureType": "Path"
@@ -116,7 +120,7 @@ _example: the flow of 12 ships between Abydos and Acre during a 170-year period_
 	            "num_journeys": "12"
 	          },
 	          "when": {
-	            "timespan": ["1283","","1453","betw. 1283 and 1453"]
+	            "timespans": [["1283","","1453","betw. 1283 and 1453"]]
 	          }
 	        }
 	      ]
